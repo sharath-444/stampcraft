@@ -15,6 +15,10 @@ No accounts, no subscriptions, and no tracking. Your photos, links, and details 
 - **Themes & shortcuts** — 4 desk surfaces, dark mode toggle, Undo/Redo (`Ctrl+Z` / `Ctrl+Shift+Z`), and a **Surprise me** randomizer.
 - **Exports & print sheets** — Export `1×` / `2×` / `4×` PNG, vector SVG, copy to clipboard, or generate printable A4 / US Letter PDF sheets (repeat one stamp, print a standalone stamp, mix designs from Vault, or bulk-generate unique stamps from a list/CSV).
 
+## Credits
+
+Inspired by [The QR Stamp](https://theqrstamp.vercel.app/) by [@ojhaverse](https://www.instagram.com/ojhaverse).
+
 ## Made by
 
 Sharath — [@_sharath._.07](https://www.instagram.com/_sharath._.07)
